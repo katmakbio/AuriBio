@@ -1,0 +1,1 @@
+AuriBio V11 — static website. Open index.html or host via GitHub Pages from main / root. Upload all files including assets folder. Contact form is demo only; no messages are sent. Nunito loads via Google Fonts. Robots noindex is intentional for the concept preview; it does not restrict public access.
